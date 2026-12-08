@@ -1,9 +1,9 @@
 AWS Data Compliance Sandbox (Terraform via Floci)
 
-Project Overview
+Project Overview:
 This project is an Infrastructure-as-Code (IaC) sandbox designed to simulate three different enterprise data compliance environments: Commercial/Proprietary, Financial and Healthcare (HIPAA). The goal was to build and enforce security baselines—such as least-privilege access, public access blocks, and audit logging—without incurring real AWS costs as well  as demonstrating security best practices. This could be the cost optimization pillar! I'm already thinking like a Solutions Architect.
 
- Architecture & Use Cases
+ Architecture & Use Cases:
 The project is divided into three isolated environments:
 
 Business Data (/businessdata): Simulates proprietary corporate data. Uses S3 with strict Block Public Access to prevent data leaks.
@@ -12,7 +12,7 @@ Financial Data (/financialdata): Simulates financial records. Includes S3 bucket
 
 Healthcare Data (/healthcaredata): Simulates HIPAA-relevant ePHI data. Uses only AWS HIPAA-eligible services, enforcing S3 Block Public Access and noting where encryption-at-rest (KMS) would be applied in production.
 
-Tools Utilized
+Tools Utilized:
 Terraform: For provisioning and managing all infrastructure.
 
 Floci (LocalStack alternative): A local AWS emulator used to test the infrastructure safely and for free.
