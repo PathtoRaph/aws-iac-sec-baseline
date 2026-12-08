@@ -6,11 +6,11 @@
 **Architecture & Use Cases**
 The project is divided into three isolated environments:
 
-* Business Data (/businessdata): Simulates proprietary corporate data. Uses S3 with strict Block Public Access to prevent data leaks.
+* Business Data (/basicdata): Simulates proprietary corporate data with general compliance requirements. Uses S3 Bucket with strict access including Block Public Access to prevent data leaks/accidental exposure
 
 * Financial Data (/financialdata): Simulates financial records. Includes S3 buckets alongside AWS CloudTrail configured to log data events to a dedicated, secure log bucket for audit compliance.
 
-* Healthcare Data (/healthcaredata): Simulates HIPAA-relevant ePHI data. Uses only AWS HIPAA-eligible services, enforcing S3 Block Public Access and noting where encryption-at-rest (KMS) would be applied in production.
+* Healthcare Data (/medicaldata): Simulates HIPAA-relevant ePHI data. Uses only AWS HIPAA-eligible services, enforcing S3 Block Public Access and noting where encryption-at-rest (KMS) would be applied in production.
 
 **Tools Utilized**
 * Terraform: For provisioning and managing all infrastructure.
