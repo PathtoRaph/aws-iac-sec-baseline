@@ -1,4 +1,4 @@
-AWS Data Compliance Sandbox (Terraform via Floci)
+***AWS Data Compliance Sandbox (Terraform via Floci)***
 
 **Project Overview** 
 *This project is an Infrastructure-as-Code (IaC) sandbox designed to simulate three different enterprise data compliance environments: Commercial/Proprietary, Financial and Healthcare (HIPAA). The goal was to build and enforce security baselines—such as least-privilege access, public access blocks, and audit logging—without incurring real AWS costs as well as demonstrating security best practices. This could be the cost optimization pillar! I'm already thinking like a Solutions Architect.*
